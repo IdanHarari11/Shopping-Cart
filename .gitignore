@@ -1,3 +1,5 @@
 
 assets/gal/shoppingGal/assets/gal/Shopping-Cart/
 .gitignore
+config.bat
+node_modules
